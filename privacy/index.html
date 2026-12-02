@@ -27,6 +27,7 @@
 <li><a href="#app-wishnote">✨ 願いを育てるノート（Wish Note）</a></li>
 <li><a href="#app-hanafuda">🎴 はじめての花札 こいこい</a></li>
 <li><a href="#app-photo-cleanup-ios">写真整理 (Photo Cleanup)</a></li>
+<li><a href="#app-video-join-ios">🎬 シンプル動画結合 (Simple Video Join)</a></li>
 </ul>
 <p>新しいアプリは、実際のデータの取扱いを確認したうえで対象に追加します。アプリにより取扱うデータや機能は異なります。</p>
 <nav class="toc" aria-label="ページ内ナビゲーション">
@@ -91,6 +92,12 @@
 <p>広告を有効にした版ではGoogle AdMobのバナー、全画面広告、任意のリワード広告を利用します。Google SDKが広告配信・測定・不正防止等のために処理する情報については共通規定とGoogleの方針を参照してください。利用可能な広告プライバシーの選択肢は設定から見直せます。広告なしの買い切り購入・復元はAppleのApp Store経由です。広告なし購入者は広告表示とリワード視聴が不要になります。購入価格はApp Storeの表示に従います。</p>
 <p>写真整理の広告を有効にした版では、iOS標準のトラッキング許可（App Tracking Transparency）を求める場合があります。許可された場合に限り、地域別の同意と設定に従い広告のパーソナライズに識別子を利用できるようにします。拒否・制限・許可未確定の場合は非パーソナライズ広告を要求し、基本の写真整理は引き続き利用できます。広告SDKによる情報収集は上記のとおりです。</p>
 </section>
+<section class="section" id="app-video-join-ios" lang="ja">
+<h2>シンプル動画結合 ― アプリ固有の取扱い</h2>
+<p>シンプル動画結合は、利用者がiOSの写真選択画面またはファイル選択画面で選択した動画のみを取得し、結合、表示、プレビュー、保存、共有に使用します。選択動画の作業用コピー、サムネイル、動画の長さ、編集中の順序、完成動画と保存状態等を端末内で扱います。動画処理は端末内で実行し、開発者運営サーバーへの動画・映像内容・ファイル名等の自動送信や、広告ターゲティングへの利用を行う独自処理はありません。アカウント登録は不要です。</p>
+<p>完成動画を写真ライブラリへ保存するため、iOSの追加専用権限を求めます。元の動画を変更または削除しません。iCloud上の素材取得や、保存した動画のiCloud写真同期は端末の設定・OSの動作に従います。共有は利用者自身の操作で行われます。作業コピーは不要になった時点で整理されます。未保存・保存状態不明の場合は復旧用ファイルを端末内に保持する場合があります。アプリ削除で作業データが失われる場合がありますが、写真アプリへ保存済みの動画はアプリ削除だけでは消去されません。言語、外観、広告表示頻度、広告報酬の日付、購入状態等は端末内に保存される場合があります。</p>
+<p>広告ありの版ではGoogle AdMobのバナー、全画面広告、任意のリワード広告を使用します。広告SDKは共通規定に記載した広告配信・測定・不正防止等に必要な情報を処理する場合があります。対象地域で必要な同意管理（UMP）を行い、利用可能な場合は設定から広告プライバシーの選択を見直せます。iOS標準ATTで許可された場合に限り、地域別の同意や設定に従って広告識別子を利用できるようにします。拒否・制限・未決定の場合は非パーソナライズ広告を要求し、動画結合の利用を制限しません。広告の永久非表示購入・復元はAppleのApp Store経由です。購入者に広告は表示されません。任意のリワード広告の報酬成立により端末の当日中の広告が非表示になります。価格はApp Storeに表示されます。</p>
+</section>
 <section class="section" id="en" lang="en">
 <h2>Privacy Policy <span class="language">English</span></h2>
 <h3>1. Scope</h3>
@@ -121,6 +128,12 @@
 <p>Deletion and album changes are initiated by your actions and confirmation through the iOS Photos library. Photos are not automatically deleted. Changes may sync through iCloud Photos. You can change photo access in iOS Settings. Removing the app may erase organizing records but does not by itself delete items from your Photos library. OS backup and restore depend on device settings.</p>
 <p>In ad-enabled versions, Google AdMob provides banner, interstitial and optional rewarded ads. Refer to the common policy and Google's disclosures for ad-related processing, including measurement and fraud prevention. Where available, revisit ad privacy choices in Settings. Apple handles the optional non-consumable Remove Ads purchase and restoration. Verified owners do not see ads or need to watch rewarded ads. The price is shown in the App Store.</p>
 <p>Ad-enabled versions of Photo Cleanup may request tracking authorization through the standard iOS App Tracking Transparency prompt. Only when authorized, and subject to applicable regional consent and settings, may identifiers be used to personalize ads. If permission is denied, restricted, or undetermined, the app requests non-personalized ads and core photo organization remains available. The advertising SDK may still process information as described above.</p>
+</section>
+<section class="section" id="app-video-join-ios-en" lang="en">
+<h2>Simple Video Join (シンプル動画結合) - App-specific details</h2>
+<p>Simple Video Join accesses only videos selected by you through the iOS Photos or Files picker, for joining, viewing, previewing, saving and sharing. Working copies, thumbnails, durations, editing order, joined videos and save status are handled on-device. Video processing is local. Our application code does not automatically send video content, filenames or other video data to a developer-operated server or use them for advertising targeting. No account is required.</p>
+<p>The app requests add-only access to save a completed video to Photos. It does not modify or delete originals. iCloud downloads and Photos synchronization depend on OS behavior and device settings. Sharing is initiated by you. Working copies are removed when no longer needed; recovery files may be retained when a result is unsaved or its save status is uncertain. Uninstalling the app may erase working data, but does not by itself delete videos saved in Photos. Language, appearance, ad frequency, reward dates and purchase status may be stored locally.</p>
+<p>Ad-enabled versions use Google AdMob for banner, interstitial and optional rewarded ads. The advertising SDK may process information described in the common policy for ad delivery, measurement and fraud prevention. The app uses UMP where required and offers ad privacy choices when applicable. It uses Apple's standard ATT prompt; access to the advertising identifier depends on permission, regional consent and device settings. Non-authorized states request non-personalized ads, without restricting video joining. Apple handles the one-time Remove Ads purchase and restoration. Verified owners are not shown ads. A completed optional rewarded ad can hide ads until the end of the local day. Prices are shown by the App Store.</p>
 </section>
 <section class="section" id="contact">
 <h2>お問い合わせ / Contact</h2>
